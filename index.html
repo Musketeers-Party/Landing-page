@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Musketeers-Party — One app for all app, all app for one app</title>
-  <meta name="description" content="Musketeers-Party is a software organization building a unified ecosystem of apps. Nép turns every walk into a treasure hunt." />
+  <title>Nép — Săn Gem &amp; Khám phá lời nhắn ẩn theo vị trí | Musketeers-Party</title>
+  <meta name="description" content="Nép là ứng dụng di động biến mỗi chuyến đi thành hành trình khám phá những lời nhắn ẩn gắn với địa điểm thật. Tải ngay bản Android APK v1.1.3." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><circle cx='18' cy='18' r='17' fill='none' stroke='%23FF4FA3' stroke-width='1.5'/><circle cx='18' cy='18' r='12' fill='none' stroke='%238B5CF6' stroke-width='0.8' opacity='0.5'/><path d='M11 11 L25 25' stroke='%23FF4FA3' stroke-width='2.5' stroke-linecap='round'/><path d='M11 25 L25 11' stroke='%238B5CF6' stroke-width='2.5' stroke-linecap='round' opacity='0.7'/><circle cx='18' cy='18' r='3.2' fill='%23FF4FA3'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -141,11 +141,12 @@
       <span><span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">Musketeers</span>-Party</span>
     </a>
     <ul id="navLinks" class="nav-links hidden md:flex items-center gap-[22px]">
-      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#mission">About</a></li>
-      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#nep">Nép</a></li>
-      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#usability">Usability</a></li>
-      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#contact">Contact</a></li>
-      <li><a class="btn-primary rounded-full px-[18px] py-[9px] text-[13px] font-bold no-underline" href="projects.html">Showcase</a></li>
+      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#mission">Giới thiệu</a></li>
+      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#nep">Tính năng</a></li>
+      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#download">Tải APK</a></li>
+      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#usability">Kiểm thử</a></li>
+      <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#contact">Phản hồi</a></li>
+      <li><a class="btn-primary rounded-full px-[18px] py-[9px] text-[13px] font-bold no-underline" href="projects.html">Chi tiết</a></li>
     </ul>
     <!-- Mobile Hamburger button -->
     <button id="hamburger" class="flex md:hidden h-10 w-10 items-center justify-center rounded-xl border border-line bg-elev2 text-ink hover:border-accent hover:text-accenthover transition-all cursor-pointer" aria-label="Menu">
@@ -156,15 +157,15 @@
 
 <!-- Mobile Sticky Navigation Bar -->
 <nav class="md:hidden sticky top-[68px] z-40 flex items-center justify-around border-b border-line bg-elev/95 px-4 py-2.5 backdrop-blur-md text-[13px] font-semibold">
-  <a href="#mission" class="text-dim hover:text-accenthover transition-colors">About</a>
-  <span class="text-line">•</span>
   <a href="#nep" class="text-dim hover:text-accenthover transition-colors">Nép</a>
   <span class="text-line">•</span>
-  <a href="#usability" class="text-dim hover:text-accenthover transition-colors">Usability</a>
+  <a href="#download" class="text-dim hover:text-accenthover transition-colors">Tải APK</a>
   <span class="text-line">•</span>
-  <a href="#contact" class="text-dim hover:text-accenthover transition-colors">Contact</a>
+  <a href="#usability" class="text-dim hover:text-accenthover transition-colors">Kiểm thử</a>
   <span class="text-line">•</span>
-  <a href="projects.html" class="font-bold text-accenthover hover:text-accent transition-colors flex items-center gap-0.5">Showcase <i data-lucide="arrow-up-right" class="h-3 w-3"></i></a>
+  <a href="#contact" class="text-dim hover:text-accenthover transition-colors">Phản hồi</a>
+  <span class="text-line">•</span>
+  <a href="projects.html" class="font-bold text-accenthover hover:text-accent transition-colors flex items-center gap-0.5">Chi tiết <i data-lucide="arrow-up-right" class="h-3 w-3"></i></a>
 </nav>
 
 <!-- Mobile Drawer Backdrop & Drawer Menu -->
@@ -188,18 +189,19 @@
     </div>
 
     <ul class="mt-6 flex flex-col gap-2 text-[15px] font-medium">
-      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#mission"><span>About</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
-      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#nep"><span>Nép</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
-      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#usability"><span>Usability Testing</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
-      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#contact"><span>Contact</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
-      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="projects.html"><span>Showcase</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#mission"><span>Giới thiệu</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#nep"><span>Tính năng Nép</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#download"><span>Tải &amp; Cài đặt APK</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#usability"><span>Kiểm thử</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="#contact"><span>Kênh phản hồi</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
+      <li><a class="drawer-link flex items-center justify-between rounded-xl px-3 py-2.5 text-dim transition-colors hover:bg-elev2 hover:text-ink" href="projects.html"><span>Chi tiết dự án</span> <i data-lucide="chevron-right" class="h-4 w-4 text-faint"></i></a></li>
     </ul>
   </div>
 
   <div class="border-t border-line pt-4">
-    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" href="projects.html">
-      <span>Explore Showcase</span>
-      <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk">
+      <span>Tải APK v1.1.3</span>
+      <i data-lucide="download" class="h-4 w-4"></i>
     </a>
   </div>
 </aside>
@@ -208,41 +210,40 @@
 <section class="hero-bg relative overflow-hidden py-20 pb-16" id="top">
   <div class="mx-auto grid max-w-container grid-cols-1 items-center gap-12 px-6 md:grid-cols-[1.15fr_0.85fr]">
     <div>
-      <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">⚔️ One app for all app, all app for one app</span>
-      <h1 class="mb-5 text-[clamp(32px,4.6vw,54px)] font-extrabold leading-[1.12] tracking-[-0.04em]">We build one <span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">unified app</span><br/>for every app in the ecosystem.</h1>
+      <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">💎 Phiên bản chính thức v1.1.3 · Android</span>
+      <h1 class="mb-5 text-[clamp(32px,4.6vw,54px)] font-extrabold leading-[1.12] tracking-[-0.04em]">Biến mỗi bước chân thành <span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">hành trình săn Gem</span>.</h1>
       <p class="mb-7 max-w-[560px] text-[17px] text-dim">
-        Musketeers-Party is a software organization built on teamwork, discipline, and
-        the bond of fellow musketeers. We craft modular, reusable foundations that
-        converge into a single seamless experience — one team, one goal, every product.
+        Nép là ứng dụng di động kết nối cảm xúc tại địa điểm thực tế: khám phá những lời nhắn ẩn danh (Gem) được giấu quanh bạn, đi bộ tới đúng tọa độ trong bán kính 20 m để mở khóa và để lại câu chuyện của riêng mình.
       </p>
       <div class="flex flex-wrap gap-3">
-        <a href="#nep" class="btn-primary inline-flex items-center gap-2 rounded-full px-[22px] py-3 text-[15px] font-bold no-underline">Explore the projects <i data-lucide="arrow-right"></i></a>
-        <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2/60 px-[22px] py-3 text-[15px] font-bold text-ink transition-all hover:border-violet hover:bg-surface3 hover:text-accenthover hover:no-underline">Get in touch <i data-lucide="mail"></i></a>
+        <a href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk" class="btn-primary inline-flex items-center gap-2 rounded-full px-[22px] py-3 text-[15px] font-bold no-underline"><i data-lucide="download"></i> Tải APK v1.1.3</a>
+        <a href="#download" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2/60 px-[22px] py-3 text-[15px] font-bold text-ink transition-all hover:border-violet hover:bg-surface3 hover:text-accenthover hover:no-underline">Hướng dẫn cài đặt <i data-lucide="arrow-down"></i></a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2/60 px-[22px] py-3 text-[15px] font-bold text-ink transition-all hover:border-violet hover:bg-surface3 hover:text-accenthover hover:no-underline">Gửi phản hồi <i data-lucide="message-square"></i></a>
       </div>
     </div>
     <div class="hero-visual relative h-[380px] w-full">
       <div class="hero-gem animate-float absolute left-[26%] top-[20%] h-[120px] w-[120px] rounded-full opacity-90"></div>
       <div class="hero-gem2 animate-float-slow absolute right-[18%] top-[40%] h-20 w-20 rounded-full opacity-80"></div>
       
-      <!-- Core value (Top Left - completely separate from stats at bottom) -->
+      <!-- Core value -->
       <div class="absolute left-2 top-4 rounded-xl border border-line bg-elev/90 px-4 py-3 backdrop-blur-md shadow-glow-card">
-        <div class="text-[11px] font-bold uppercase tracking-[0.08em] text-faint">Core value</div>
-        <div class="text-sm font-semibold text-ink">Users come first</div>
+        <div class="text-[11px] font-bold uppercase tracking-[0.08em] text-faint">Giá trị cốt lõi</div>
+        <div class="text-sm font-semibold text-ink">Khám phá thật · Riêng tư vị trí</div>
       </div>
 
-      <!-- Mission (Top Right) -->
+      <!-- Unlock Rule -->
       <div class="absolute right-2 top-24 rounded-xl border border-line bg-elev/90 px-4 py-3 backdrop-blur-md shadow-glow-card">
-        <div class="text-[11px] font-bold uppercase tracking-[0.08em] text-faint">Mission</div>
-        <div class="text-sm font-semibold text-ink">One app. All apps. For one team.</div>
+        <div class="text-[11px] font-bold uppercase tracking-[0.08em] text-faint">Mở khóa tại chỗ</div>
+        <div class="text-sm font-semibold text-ink">Bán kính 20 m · GPS ±15 m</div>
       </div>
 
-      <!-- Stats Bar (Bottom Right) -->
+      <!-- Stats Bar -->
       <div class="absolute right-0 bottom-2 flex items-center gap-4 rounded-xl border border-line bg-elev2/95 px-4 py-3 backdrop-blur-md shadow-glow-card">
-        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">GitHub stars</div><div class="text-[15px] font-semibold text-immortal">1 ★</div></div>
+        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Phiên bản</div><div class="text-[15px] font-semibold text-immortal">v1.1.3</div></div>
         <div class="h-6 w-px bg-line"></div>
-        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Public repos</div><div class="text-[15px] font-semibold text-ink">4</div></div>
+        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Nền tảng</div><div class="text-[15px] font-semibold text-ink">Android 13+</div></div>
         <div class="h-6 w-px bg-line"></div>
-        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Core team</div><div class="text-[15px] font-semibold text-cyan">1</div></div>
+        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Giấy phép</div><div class="text-[15px] font-semibold text-cyan">Miễn phí</div></div>
       </div>
     </div>
   </div>
@@ -250,10 +251,10 @@
 
 <!-- STATS -->
 <div class="flex flex-wrap items-center justify-between gap-7 border-b border-line bg-elev px-6 py-[18px]">
-  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-immortal">1</strong>GitHub stars</span>
-  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-ink">4</strong>Public repositories</span>
-  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-cyan">1</strong>Core team</span>
-  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-good">0</strong>Open issues</span>
+  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-immortal">5 km</strong>Bán kính quét Gem quanh bạn</span>
+  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-ink">20 m</strong>Phạm vi mở khóa tại chỗ</span>
+  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-cyan">v1.1.3</strong>Bản phát hành Android mới nhất</span>
+  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-good">100%</strong>Miễn phí &amp; bản đồ OpenStreetMap</span>
 </div>
 
 <!-- MISSION -->
@@ -261,73 +262,149 @@
   <div class="mx-auto max-w-container px-6">
     <div class="grid grid-cols-1 items-center gap-12 py-16 md:grid-cols-2">
       <div>
-        <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">Our philosophy</span>
-        <h2 class="mb-3 text-[30px] font-extrabold tracking-[-0.03em] text-ink">The Musketeer Code</h2>
+        <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">Giá trị cốt lõi</span>
+        <h2 class="mb-3 text-[30px] font-extrabold tracking-[-0.03em] text-ink">Vì sao chọn Nép?</h2>
         <p class="text-[15px] text-dim">
-          No piece of code stands alone. Every module, library, and service supports
-          one another to defend a single goal: the finest product for our users.
+          Mỗi Gem là một câu chuyện gắn liền với không gian thật. Nép khuyến khích người trẻ bước ra ngoài, quan sát những góc quen thuộc theo cách mới mẻ mà vẫn bảo vệ tuyệt đối thông tin cá nhân.
         </p>
       </div>
       <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
         <div class="reveal rounded-2xl border border-line bg-bg p-5 transition-all duration-200 hover:border-violet hover:shadow-[0_8px_30px_rgba(139,92,246,0.15)]">
           <i class="code-icon block text-good text-[26px] [&>svg]:h-[26px] [&>svg]:w-[26px]" data-lucide="shield-check"></i>
-          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">User Center</h3>
-          <p class="text-[13px] leading-[1.55] text-dim">The user and the value delivered are the highest priority in every line of code we write.</p>
+          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">Riêng tư vị trí</h3>
+          <p class="text-[13px] leading-[1.55] text-dim">Chỉ truy cập GPS khi bạn đang mở ứng dụng; không chia sẻ vị trí người chơi với người khác.</p>
         </div>
         <div class="reveal rounded-2xl border border-line bg-bg p-5 transition-all duration-200 hover:border-violet hover:shadow-[0_8px_30px_rgba(139,92,246,0.15)]">
-          <i class="block text-violet text-[26px] [&>svg]:h-[26px] [&>svg]:w-[26px]" data-lucide="users"></i>
-          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">Collaborative Craftsmanship</h3>
-          <p class="text-[13px] leading-[1.55] text-dim">Brutal code review with a constructive spirit. One bug is the team's bug; one win is the team's win.</p>
+          <i class="block text-violet text-[26px] [&>svg]:h-[26px] [&>svg]:w-[26px]" data-lucide="map-pin"></i>
+          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">Trải nghiệm tại chỗ</h3>
+          <p class="text-[13px] leading-[1.55] text-dim">Nội dung Gem được bảo mật ở máy chủ và chỉ mở khóa khi bạn thực sự có mặt trong phạm vi 20 m.</p>
         </div>
         <div class="reveal rounded-2xl border border-line bg-bg p-5 transition-all duration-200 hover:border-violet hover:shadow-[0_8px_30px_rgba(139,92,246,0.15)]">
-          <i class="block text-cyan text-[26px] [&>svg]:h-[26px] [&>svg]:w-[26px]" data-lucide="lightbulb"></i>
-          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">Continuous Mastery</h3>
-          <p class="text-[13px] leading-[1.55] text-dim">Constantly sharpen skills, adopt new technology, and uphold Clean Code and Design Patterns.</p>
+          <i class="block text-cyan text-[26px] [&>svg]:h-[26px] [&>svg]:w-[26px]" data-lucide="sparkles"></i>
+          <h3 class="mb-2 mt-2 text-[15px] font-bold tracking-[-0.01em] text-ink">Cộng đồng chọn lọc</h3>
+          <p class="text-[13px] leading-[1.55] text-dim">Bình chọn Hay (+2 giờ) hoặc Không hay (-4 giờ) và báo cáo vi phạm để giữ nội dung chất lượng.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FEATURED PROJECT: NÉP (the single pinned main app) -->
+<!-- FEATURED PROJECT: NÉP -->
 <section class="featured-bg py-16" id="nep">
   <div class="mx-auto max-w-container px-6">
     <div class="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
       <div class="featured-card reveal relative overflow-hidden rounded-2xl border border-line bg-elev p-8 transition duration-200 hover:-translate-y-0.5 hover:border-accent hover:shadow-[0_24px_50px_rgba(0,0,0,0.5),0_0_30px_rgba(255,79,163,0.18)]">
         <div class="relative z-10 flex items-center gap-4 mb-3">
-          <img src="assets/nep-logo.jpg" alt="Nép logo" class="h-16 w-16 rounded-2xl border border-white/10 shadow-[0_0_24px_rgba(255,79,163,0.4)] object-cover" />
+          <img src="assets/nep-logo.jpg" alt="Logo Nép" class="h-16 w-16 rounded-2xl border border-white/10 shadow-[0_0_24px_rgba(255,79,163,0.4)] object-cover" />
           <div>
             <div class="text-[26px] font-extrabold tracking-[-0.03em] text-ink">Nép</div>
-            <div class="text-sm font-medium text-faint">Musketeers-Party · React Native</div>
+            <div class="text-sm font-medium text-faint">Musketeers-Party · Android APK v1.1.3</div>
           </div>
         </div>
         <div class="relative z-10">
-          <p class="my-3 text-[16px] leading-[1.7] text-dim">Turn every walk into a treasure hunt. Anonymous messages hidden in real-world places reveal the city's secret corners, unexpected stories, and local perspectives — one step at a time.</p>
+          <p class="my-3 text-[16px] leading-[1.7] text-dim">Khám phá những lời nhắn ẩn danh được giấu tại các địa điểm thật quanh bạn — mỗi điểm dừng chân là một câu chuyện địa phương, góc chụp đẹp hoặc gợi ý quán quen thú vị.</p>
           <div class="mb-2.5 mt-3.5 flex flex-wrap gap-2">
-            <span class="inline-block whitespace-nowrap rounded-full border border-accent/40 bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-accenthover">React Native</span>
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Mobile</span>
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Map &amp; location</span>
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">MIT license</span>
+            <span class="inline-block whitespace-nowrap rounded-full border border-accent/40 bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-accenthover">React Native / Expo</span>
+            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Go / Gin Backend</span>
+            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">OpenStreetMap</span>
+            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Android 13+</span>
           </div>
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-immortal">★ 1</span>
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">🍴 0 forks</span>
-            <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-cyan">🐛 14 issues</span>
-            <a class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-dim transition-colors hover:text-accenthover hover:no-underline ml-1" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">View on GitHub <i data-lucide="external-link"></i></a>
+          <div class="mt-4 flex flex-wrap items-center gap-3">
+            <a class="btn-primary inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk"><i data-lucide="download" class="h-4 w-4"></i> Tải Nep-1.1.3.apk</a>
+            <a class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Mã nguồn GitHub <i data-lucide="external-link" class="h-4 w-4"></i></a>
           </div>
         </div>
-        <div class="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-accent via-magenta to-blue px-2.5 py-[5px] text-[11px] font-extrabold uppercase tracking-[0.08em] text-white shadow-[0_0_16px_rgba(255,79,163,0.4)]"><i data-lucide="award"></i> Pinned</div>
+        <div class="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-accent via-magenta to-blue px-2.5 py-[5px] text-[11px] font-extrabold uppercase tracking-[0.08em] text-white shadow-[0_0_16px_rgba(255,79,163,0.4)]"><i data-lucide="award"></i> Chính thức</div>
       </div>
       <div class="reveal rounded-2xl border border-line bg-elev p-7 transition duration-200 hover:-translate-y-0.5 hover:border-violet hover:shadow-[0_24px_50px_rgba(0,0,0,0.5),0_0_24px_rgba(139,92,246,0.15)]">
         <i class="block text-cyan [&>svg]:h-7 [&>svg]:w-7" data-lucide="compass"></i>
-        <div class="mt-3 text-[20px] font-bold text-ink">How it works</div>
-        <p class="my-3 text-sm leading-[1.65] text-dim">A mobile-first experience: find "Gems" on a map, walk toward a coordinate, and unlock anonymous messages within a 15–20 m radius. Position is a core part of the unlock logic, so permissions are handled carefully and the data stays anonymous.</p>
-        <ul class="mt-3.5 mb-1 pl-5">
-          <li class="mb-1.5 text-sm text-dim">View Gems on a map</li>
-          <li class="mb-1.5 text-sm text-dim">Move to a coordinate</li>
-          <li class="text-sm text-dim">Unlock a message within 15–20 m</li>
+        <div class="mt-3 text-[20px] font-bold text-ink">Tính năng chính</div>
+        <p class="my-3 text-sm leading-[1.65] text-dim">Đầy đủ hai luồng Săn Gem và Thả Gem trên nền bản đồ trực quan, hỗ trợ ngoại tuyến vùng 5 km gần nhất và đa ngôn ngữ (Tiếng Việt, Anh, Pháp):</p>
+        <ul class="mt-3.5 mb-1 pl-5 space-y-1.5">
+          <li class="text-sm text-dim"><strong class="text-ink">Bản đồ săn Gem 5 km:</strong> Ghim 2D, gom cụm thông minh, vòng mở khóa 20 m và thanh tìm kiếm địa điểm.</li>
+          <li class="text-sm text-dim"><strong class="text-ink">Chỉ đường đi bộ:</strong> Tự động mở Google Maps chế độ đi bộ cho Gem ở xa hơn 20 m.</li>
+          <li class="text-sm text-dim"><strong class="text-ink">Mở khóa &amp; Đánh giá:</strong> Nhấn giữ 2 giây để mở lời nhắn; bình chọn Hay/Không hay, lưu Kho Gem và báo cáo.</li>
+          <li class="text-sm text-dim"><strong class="text-ink">Thả Gem &amp; Hồ sơ:</strong> Soạn lời nhắn theo chủ đề, đổi username/mật khẩu và kiểm tra cập nhật APK ngay trong app.</li>
         </ul>
-        <a class="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-accenthover transition-colors hover:text-accent hover:no-underline" href="projects.html#wiki">Explore the details <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- ACTUAL SCREENSHOTS -->
+    <div class="mt-14" id="screenshots">
+      <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <span class="mb-2 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">Ảnh chụp thực tế</span>
+          <h3 class="text-2xl font-extrabold tracking-[-0.02em] text-ink">Giao diện trên Android (v1.1.3)</h3>
+        </div>
+        <p class="text-sm text-dim">Ảnh chụp trực tiếp từ bản APK phát hành trên thiết bị thật.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-map-cluster.jpg" alt="Bản đồ gom cụm Gem" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Bản đồ gom cụm Gem</div>
+        </div>
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-map.jpg" alt="Vòng mở khóa 20 m" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Vòng mở khóa 20 m</div>
+        </div>
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-locked-directions.jpg" alt="Chỉ đường Google Maps" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Chỉ đường Google Maps</div>
+        </div>
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-unlock.jpg" alt="Màn đọc và đánh giá Gem" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Đọc &amp; Đánh giá Gem</div>
+        </div>
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-drop-composer.jpg" alt="Soạn lời nhắn thả Gem" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Soạn lời nhắn thả Gem</div>
+        </div>
+        <div class="rounded-2xl border border-line bg-elev p-2.5">
+          <img src="assets/screenshots/apk-drop.jpg" alt="Xác nhận thả Gem thành công" class="w-full rounded-xl object-cover" />
+          <div class="mt-2 text-center text-xs font-medium text-dim">Xác nhận thả Gem</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOWNLOAD & INSTALL INSTRUCTIONS -->
+    <div class="mt-14 rounded-2xl border border-lineStrong bg-elev p-6 md:p-8 shadow-glow-card" id="download">
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-[0.9fr_1.1fr] items-center">
+        <div>
+          <span class="mb-2 inline-block rounded-full border border-cyan/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-cyan">Phân phối APK · Android 13+</span>
+          <h3 class="mb-3 text-2xl font-extrabold text-ink">Tải về và cài đặt Nép</h3>
+          <p class="mb-5 text-sm leading-relaxed text-dim">
+            Ứng dụng hoạt động độc lập, không cần môi trường phát triển. Bạn có thể tải trực tiếp tệp cài đặt APK bản mới nhất từ GitHub Releases.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk" class="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold no-underline">
+              <i data-lucide="download" class="h-4 w-4"></i> Tải Nep-1.1.3.apk
+            </a>
+            <a href="https://github.com/Musketeers-Party/Nep/releases" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2 px-5 py-3 text-sm font-bold text-ink transition-all hover:border-violet hover:text-accenthover hover:no-underline">
+              <i data-lucide="tag" class="h-4 w-4"></i> Tất cả bản phát hành
+            </a>
+            <a href="assets/Musketeers-Party_poster.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2 px-5 py-3 text-sm font-bold text-ink transition-all hover:border-pink hover:text-accenthover hover:no-underline">
+              <i data-lucide="file-text" class="h-4 w-4"></i> Poster A0 (PDF)
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div class="rounded-xl border border-line bg-bg p-4">
+            <div class="mb-1 text-xs font-bold text-accenthover">Bước 1 · Tải tệp APK</div>
+            <p class="text-xs leading-relaxed text-dim">Nhấn nút <strong>Tải Nep-1.1.3.apk</strong> trên điện thoại Android (tương thích Android 13 / API 33 trở lên).</p>
+          </div>
+          <div class="rounded-xl border border-line bg-bg p-4">
+            <div class="mb-1 text-xs font-bold text-accenthover">Bước 2 · Cấp quyền cài đặt</div>
+            <p class="text-xs leading-relaxed text-dim">Mở tệp vừa tải và bật <em>"Cho phép cài đặt từ nguồn này"</em> nếu hệ thống hỏi.</p>
+          </div>
+          <div class="rounded-xl border border-line bg-bg p-4">
+            <div class="mb-1 text-xs font-bold text-accenthover">Bước 3 · Cấp quyền Vị trí</div>
+            <p class="text-xs leading-relaxed text-dim">Mở Nép và chọn <em>"Chỉ cho phép khi dùng ứng dụng"</em> để định vị bản đồ và mở khóa Gem.</p>
+          </div>
+          <div class="rounded-xl border border-line bg-bg p-4">
+            <div class="mb-1 text-xs font-bold text-accenthover">Bước 4 · Trải nghiệm ngay</div>
+            <p class="text-xs leading-relaxed text-dim">Đăng ký bằng Email, đăng nhập Google hoặc vào ngay bằng chế độ <strong>Khách (Guest)</strong>.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -888,36 +965,41 @@
   </div>
 </section>
 
-<!-- CTA / BETA REGISTRATION -->
+<!-- FEEDBACK CHANNEL -->
 <section class="border-y border-line bg-bg py-16" id="contact">
   <div class="mx-auto max-w-container px-6">
     <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1fr_1.15fr]">
       <div>
-        <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">⚔️ Trải nghiệm sớm</span>
-        <h2 class="mb-3 text-[32px] font-extrabold leading-tight text-ink">Đăng ký nhận bản Beta <span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">"Nép"</span></h2>
+        <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">💬 Kênh phản hồi</span>
+        <h2 class="mb-3 text-[32px] font-extrabold leading-tight text-ink">Gửi góp ý &amp; báo lỗi cho <span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">"Nép"</span></h2>
         <p class="text-[15px] leading-relaxed text-dim">
-          Đăng ký hoàn toàn tự nguyện. Nhóm Musketeers-Party sẽ liên hệ khi phiên bản thử nghiệm (Beta) sẵn sàng.
+          Mọi phản hồi về trải nghiệm sử dụng, lỗi GPS/hiển thị hoặc đề xuất tính năng mới đều giúp nhóm Musketeers-Party hoàn thiện ứng dụng tốt hơn.
         </p>
         <div class="mt-6 flex flex-col gap-3">
           <div class="flex items-center gap-3 text-sm text-dim">
             <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent"><i data-lucide="check"></i></span>
-            <span>Trải nghiệm trước tính năng săn kho báu và mở khóa thông điệp</span>
+            <span>Đánh giá trải nghiệm săn Gem và mở khóa tại chỗ</span>
           </div>
           <div class="flex items-center gap-3 text-sm text-dim">
             <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet/15 text-violet"><i data-lucide="check"></i></span>
-            <span>Đóng góp ý kiến trực tiếp với đội ngũ phát triển Musketeers</span>
+            <span>Báo lỗi trực tiếp qua biểu mẫu hoặc GitHub Issues</span>
           </div>
           <div class="flex items-center gap-3 text-sm text-dim">
             <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cyan/15 text-cyan"><i data-lucide="check"></i></span>
-            <span>Nhận huy hiệu và quyền lợi dành riêng cho Early Supporters</span>
+            <span>Gợi ý khu vực đặt Gem mới cho cộng đồng</span>
           </div>
+        </div>
+        <div class="mt-6">
+          <a href="https://github.com/Musketeers-Party/Nep/issues/new" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2 px-5 py-2.5 text-sm font-bold text-ink transition-all hover:border-accent hover:text-accenthover hover:no-underline">
+            <i data-lucide="bug" class="h-4 w-4"></i> Báo lỗi trên GitHub Issues
+          </a>
         </div>
       </div>
 
       <div class="rounded-2xl border border-lineStrong bg-elev p-6 md:p-8 shadow-glow-card">
         <div class="mb-5 border-b border-line pb-4">
-          <h3 class="text-xl font-bold text-ink">Phiếu đăng ký thử nghiệm</h3>
-          <p class="mt-1 text-xs text-faint"><span class="text-accent">*</span> Biểu thị câu hỏi bắt buộc</p>
+          <h3 class="text-xl font-bold text-ink">Phiếu phản hồi người dùng</h3>
+          <p class="mt-1 text-xs text-faint"><span class="text-accent">*</span> Thông tin bắt buộc</p>
         </div>
 
         <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
@@ -932,15 +1014,15 @@
 
           <div class="mb-4">
             <label for="contactInput" class="mb-1.5 block text-sm font-semibold text-ink">
-              Email hoặc Zalo <span class="text-accent">*</span>
+              Nội dung góp ý hoặc Email liên hệ <span class="text-accent">*</span>
             </label>
-            <input type="text" id="contactInput" name="entry.1835259888" required placeholder="Địa chỉ email hoặc SĐT Zalo"
+            <input type="text" id="contactInput" name="entry.1835259888" required placeholder="Nhận xét về app hoặc email để nhóm phản hồi"
               class="w-full rounded-xl border border-line bg-elev2 px-4 py-3 text-sm text-ink outline-none transition-all placeholder:text-faint focus:border-accent focus:ring-2 focus:ring-accent/20" />
           </div>
 
           <div class="mb-5">
             <label class="mb-2 block text-sm font-semibold text-ink">
-              Bạn dùng điện thoại nào?
+              Thiết bị bạn đã thử nghiệm
             </label>
             <div class="grid grid-cols-2 gap-3">
               <label class="flex cursor-pointer items-center gap-2.5 rounded-xl border border-line bg-elev2 p-3 transition-all hover:border-violet has-[:checked]:border-accent has-[:checked]:bg-elev2 has-[:checked]:text-accenthover">
@@ -955,16 +1037,12 @@
           </div>
 
           <button id="submitBtn" class="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 text-[15px] font-bold shadow-glow-pink hover:brightness-110" type="submit">
-            <span>Đăng ký nhận bản Beta</span>
+            <span>Gửi phản hồi</span>
             <i data-lucide="send"></i>
           </button>
         </form>
 
         <div id="feedBack" class="mt-4 hidden text-center text-sm font-medium"></div>
-
-        <!-- <div class="mt-4 text-center text-xs text-faint">
-          Biểu mẫu đồng bộ trực tiếp với <a href="https://docs.google.com/forms/d/e/1FAIpQLScrKLronuqY6QfXAjvYy3Km4ByW1Y4bTYQ_PMzVhlatTDkx6w/viewform?usp=dialog" target="_blank" rel="noopener" class="text-dim underline hover:text-accenthover">Google Biểu mẫu</a>.
-        </div> -->
       </div>
     </div>
   </div>
@@ -975,31 +1053,31 @@
   <div class="mx-auto grid max-w-container grid-cols-1 gap-6 px-6 py-9 md:grid-cols-2 lg:grid-cols-4">
     <div>
       <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">⚔️ Musketeers-Party</h4>
-      <p class="text-sm text-dim">One app for all app, all app for one app.</p>
+      <p class="text-sm text-dim">Ứng dụng săn Gem &amp; khám phá lời nhắn ẩn theo vị trí thực tế.</p>
     </div>
     <div>
-      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Explore</h4>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#mission">The Musketeer Code</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#nep">Featured project: Nép</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#usability">Usability Testing</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="projects.html">Showcase</a>
-      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#contact">Contact</a>
+      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Khám phá</h4>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#mission">Giới thiệu &amp; Giá trị</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#nep">Ứng dụng Nép</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#download">Tải &amp; Cài đặt APK</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#usability">Kiểm thử khả năng sử dụng</a>
+      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="#contact">Kênh phản hồi</a>
     </div>
     <div>
-      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Repositories</h4>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Nép</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep-Server" target="_blank" rel="noopener">Nep-Server</a>
-      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/.github" target="_blank" rel="noopener">.github</a>
+      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Mã nguồn</h4>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Nép (Mobile)</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep-Server" target="_blank" rel="noopener">Nep-Server (Backend)</a>
+      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/releases" target="_blank" rel="noopener">Bản phát hành APK</a>
     </div>
     <div>
-      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Connect</h4>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party" target="_blank" rel="noopener">GitHub organization</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/issues" target="_blank" rel="noopener">Report an issue</a>
-      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/blob/main/SECURITY.md" target="_blank" rel="noopener">Security policy</a>
+      <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Liên kết</h4>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party" target="_blank" rel="noopener">Tổ chức GitHub</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/issues" target="_blank" rel="noopener">Báo lỗi (Issues)</a>
+      <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/blob/main/SECURITY.md" target="_blank" rel="noopener">Chính sách bảo mật</a>
     </div>
   </div>
   <div class="border-t border-line px-6 py-[18px] text-center text-[13px] text-faint">
-    &copy; 2026 Musketeers-Party. Built with ♥ by the Musketeers.
+    &copy; 2026 Musketeers-Party. Phát triển bởi nhóm Musketeers.
   </div>
 </footer>
 
@@ -1007,11 +1085,11 @@
 <div class="modal-backdrop fixed inset-0 z-[100] items-center justify-center bg-black/70 p-6 backdrop-blur-md" id="modal">
   <div class="w-full max-w-[520px] rounded-2xl border border-lineStrong bg-elev p-7 shadow-glow-card">
     <button id="modalClose" class="absolute right-4 top-4 cursor-pointer border-none bg-transparent p-0 text-faint hover:text-ink"><i data-lucide="x"></i></button>
-    <h2 id="modalTitle" class="mb-2 text-[22px] font-bold text-ink">Project detail</h2>
+    <h2 id="modalTitle" class="mb-2 text-[22px] font-bold text-ink">Chi tiết dự án</h2>
     <p id="modalText" class="mb-[18px] text-sm leading-[1.6] text-dim"></p>
     <div class="flex flex-wrap gap-2.5">
       <input id="modalRepo" type="text" readonly class="w-full rounded-lg border border-line bg-elev2 px-3.5 py-[11px] text-sm font-semibold text-ink outline-none" />
-      <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn-primary self-center rounded-full px-5 py-[11px] text-[13px] font-bold no-underline">Open on GitHub</a>
+      <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn-primary self-center rounded-full px-5 py-[11px] text-[13px] font-bold no-underline">Mở trên GitHub</a>
     </div>
   </div>
 </div>
@@ -1020,8 +1098,8 @@
   window.__projectData = {
     nep: {
       name: 'Nép',
-      desc: 'Turn every walk into a treasure hunt. Anonymous messages hidden in real-world places reveal the city\'s secret corners, unexpected stories, and local perspectives.',
-      tags: ['React Native', 'Mobile', 'Map & location', 'MIT license'],
+      desc: 'Biến mỗi chuyến đi thành hành trình săn Gem — khám phá lời nhắn ẩn danh gắn tại địa điểm thật trong bán kính 20 m.',
+      tags: ['React Native', 'Go / Gin', 'OpenStreetMap', 'Android 13+'],
       repo: 'Musketeers-Party/Nep',
       link: 'https://github.com/Musketeers-Party/Nep'
     }
@@ -1153,18 +1231,18 @@
           body: formData
         });
         feedBack.className = 'mt-4 rounded-xl border border-good/30 bg-good/15 p-3 text-sm text-good';
-        feedBack.innerHTML = '🎉 Đăng ký thành công! Nhóm Musketeers sẽ liên hệ với bạn khi bản Beta sẵn sàng.';
+        feedBack.innerHTML = '🎉 Cảm ơn bạn đã gửi phản hồi! Nhóm Musketeers-Party đã ghi nhận góp ý của bạn.';
         feedBack.classList.remove('hidden');
         form.reset();
       } catch (err) {
         form.submit();
         feedBack.className = 'mt-4 rounded-xl border border-good/30 bg-good/15 p-3 text-sm text-good';
-        feedBack.innerHTML = '🎉 Đăng ký thành công! Nhóm Musketeers sẽ liên hệ với bạn khi bản Beta sẵn sàng.';
+        feedBack.innerHTML = '🎉 Cảm ơn bạn đã gửi phản hồi! Nhóm Musketeers-Party đã ghi nhận góp ý của bạn.';
         feedBack.classList.remove('hidden');
         form.reset();
       } finally {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = '<span>Đăng ký nhận bản Beta</span> <i data-lucide="send"></i>';
+        submitBtn.innerHTML = '<span>Gửi phản hồi</span> <i data-lucide="send"></i>';
         if (window.lucide) lucide.createIcons();
       }
     });
