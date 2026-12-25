@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chi tiết dự án Nép — Musketeers-Party</title>
   <meta name="description" content="Giới thiệu chi tiết ứng dụng di động Nép cùng tài liệu Wiki trực tiếp từ GitHub." />
+  <script defer src="assets/latest-apk.js"></script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><circle cx='18' cy='18' r='17' fill='none' stroke='%23FF4FA3' stroke-width='1.5'/><circle cx='18' cy='18' r='12' fill='none' stroke='%238B5CF6' stroke-width='0.8' opacity='0.5'/><path d='M11 11 L25 25' stroke='%23FF4FA3' stroke-width='2.5' stroke-linecap='round'/><path d='M11 25 L25 11' stroke='%238B5CF6' stroke-width='2.5' stroke-linecap='round' opacity='0.7'/><circle cx='18' cy='18' r='3.2' fill='%23FF4FA3'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -137,7 +138,7 @@
       <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#projects">Dự án</a></li>
       <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="#wiki">Wiki</a></li>
       <li><a class="text-sm font-medium text-dim transition-colors hover:text-ink hover:no-underline" href="index.html#contact">Phản hồi</a></li>
-      <li><a class="btn-primary inline-flex items-center gap-2 rounded-full px-[18px] py-[9px] text-[13px] font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk"><i data-lucide="download" class="h-4 w-4"></i> Tải APK</a></li>
+      <li><a class="btn-primary inline-flex items-center gap-2 rounded-full px-[18px] py-[9px] text-[13px] font-bold no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest"><i data-lucide="download" class="h-4 w-4"></i> Tải APK</a></li>
     </ul>
     <!-- Mobile Hamburger button -->
     <button id="hamburger" class="flex md:hidden h-10 w-10 items-center justify-center rounded-xl border border-line bg-elev2 text-ink hover:border-accent hover:text-accenthover transition-all cursor-pointer" aria-label="Menu">
@@ -186,9 +187,9 @@
   </div>
 
   <div class="border-t border-line pt-4">
-    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk">
+    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest">
       <i data-lucide="download" class="h-4 w-4"></i>
-      <span>Tải APK v1.1.3</span>
+      <span>Tải APK <span data-version></span></span>
     </a>
   </div>
 </aside>
@@ -206,7 +207,7 @@
         <img src="assets/nep-logo.jpg" alt="Logo Nép" class="h-16 w-16 rounded-2xl border border-white/10 shadow-[0_0_24px_rgba(255,79,163,0.4)] object-cover" />
         <div>
           <div class="text-[26px] font-extrabold tracking-[-0.03em] text-ink">Nép</div>
-          <div class="text-sm font-medium text-faint">Musketeers-Party · Android APK v1.1.3</div>
+          <div class="text-sm font-medium text-faint">Musketeers-Party · Android APK <span data-version></span></div>
         </div>
       </div>
       <div class="relative z-10">
@@ -218,7 +219,7 @@
           <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Android 13+</span>
         </div>
         <div class="flex flex-wrap items-center gap-3 mt-4">
-          <a class="btn-primary inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk"><i data-lucide="download" class="h-4 w-4"></i> Tải Nep-1.1.3.apk</a>
+          <a class="btn-primary inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest"><i data-lucide="download" class="h-4 w-4"></i> Tải <span data-apk-name>APK</span></a>
           <a class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Xem mã nguồn <i data-lucide="external-link" class="h-4 w-4"></i></a>
         </div>
       </div>
@@ -311,7 +312,7 @@
     <div>
       <h4 class="mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-faint">Nép</h4>
       <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Mã nguồn</a>
-      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/releases" target="_blank" rel="noopener">Tải APK</a>
+      <a class="mb-2 block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest">Tải APK</a>
       <a class="block text-sm text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep/issues" target="_blank" rel="noopener">Báo lỗi</a>
     </div>
     <div>

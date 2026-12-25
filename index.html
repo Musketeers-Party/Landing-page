@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nép — Săn Gem &amp; Khám phá lời nhắn ẩn theo vị trí | Musketeers-Party</title>
-  <meta name="description" content="Nép là ứng dụng di động biến mỗi chuyến đi thành hành trình khám phá những lời nhắn ẩn gắn với địa điểm thật. Tải ngay bản Android APK v1.1.3." />
+  <meta name="description" content="Nép là ứng dụng di động biến mỗi chuyến đi thành hành trình khám phá những lời nhắn ẩn gắn với địa điểm thật. Tải bản APK mới nhất cho Android." />
+  <script defer src="assets/latest-apk.js"></script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><circle cx='18' cy='18' r='17' fill='none' stroke='%23FF4FA3' stroke-width='1.5'/><circle cx='18' cy='18' r='12' fill='none' stroke='%238B5CF6' stroke-width='0.8' opacity='0.5'/><path d='M11 11 L25 25' stroke='%23FF4FA3' stroke-width='2.5' stroke-linecap='round'/><path d='M11 25 L25 11' stroke='%238B5CF6' stroke-width='2.5' stroke-linecap='round' opacity='0.7'/><circle cx='18' cy='18' r='3.2' fill='%23FF4FA3'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -199,8 +200,8 @@
   </div>
 
   <div class="border-t border-line pt-4">
-    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk">
-      <span>Tải APK v1.1.3</span>
+    <a class="btn-primary flex w-full items-center justify-center gap-2 rounded-full py-3 text-sm font-bold no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest">
+      <span>Tải APK <span data-version></span></span>
       <i data-lucide="download" class="h-4 w-4"></i>
     </a>
   </div>
@@ -210,13 +211,13 @@
 <section class="hero-bg relative overflow-hidden py-20 pb-16" id="top">
   <div class="mx-auto grid max-w-container grid-cols-1 items-center gap-12 px-6 md:grid-cols-[1.15fr_0.85fr]">
     <div>
-      <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">💎 Phiên bản chính thức v1.1.3 · Android</span>
+      <span class="mb-3 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">💎 Phiên bản chính thức <span data-version></span> · Android</span>
       <h1 class="mb-5 text-[clamp(32px,4.6vw,54px)] font-extrabold leading-[1.12] tracking-[-0.04em]">Biến mỗi bước chân thành <span class="bg-gradient-to-r from-accent via-accenthover to-violet bg-clip-text text-transparent">hành trình săn Gem</span>.</h1>
       <p class="mb-7 max-w-[560px] text-[17px] text-dim">
         Nép là ứng dụng di động kết nối cảm xúc tại địa điểm thực tế: khám phá những lời nhắn ẩn danh (Gem) được giấu quanh bạn, đi bộ tới đúng tọa độ trong bán kính 20 m để mở khóa và để lại câu chuyện của riêng mình.
       </p>
       <div class="flex flex-wrap gap-3">
-        <a href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk" class="btn-primary inline-flex items-center gap-2 rounded-full px-[22px] py-3 text-[15px] font-bold no-underline"><i data-lucide="download"></i> Tải APK v1.1.3</a>
+        <a data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest" class="btn-primary inline-flex items-center gap-2 rounded-full px-[22px] py-3 text-[15px] font-bold no-underline"><i data-lucide="download"></i> Tải APK <span data-version></span></a>
         <a href="#download" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2/60 px-[22px] py-3 text-[15px] font-bold text-ink transition-all hover:border-violet hover:bg-surface3 hover:text-accenthover hover:no-underline">Hướng dẫn cài đặt <i data-lucide="arrow-down"></i></a>
         <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2/60 px-[22px] py-3 text-[15px] font-bold text-ink transition-all hover:border-violet hover:bg-surface3 hover:text-accenthover hover:no-underline">Gửi phản hồi <i data-lucide="message-square"></i></a>
       </div>
@@ -239,7 +240,7 @@
 
       <!-- Stats Bar -->
       <div class="absolute right-0 bottom-2 flex items-center gap-4 rounded-xl border border-line bg-elev2/95 px-4 py-3 backdrop-blur-md shadow-glow-card">
-        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Phiên bản</div><div class="text-[15px] font-semibold text-immortal">v1.1.3</div></div>
+        <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Phiên bản</div><div data-version class="text-[15px] font-semibold text-immortal">Mới nhất</div></div>
         <div class="h-6 w-px bg-line"></div>
         <div><div class="text-[11px] font-bold uppercase tracking-[0.12em] text-faint">Nền tảng</div><div class="text-[15px] font-semibold text-ink">Android 13+</div></div>
         <div class="h-6 w-px bg-line"></div>
@@ -253,7 +254,7 @@
 <div class="flex flex-wrap items-center justify-between gap-7 border-b border-line bg-elev px-6 py-[18px]">
   <span class="text-[13px] text-dim"><strong class="block text-[22px] text-immortal">5 km</strong>Bán kính quét Gem quanh bạn</span>
   <span class="text-[13px] text-dim"><strong class="block text-[22px] text-ink">20 m</strong>Phạm vi mở khóa tại chỗ</span>
-  <span class="text-[13px] text-dim"><strong class="block text-[22px] text-cyan">v1.1.3</strong>Bản phát hành Android mới nhất</span>
+  <span class="text-[13px] text-dim"><strong data-version class="block text-[22px] text-cyan">APK</strong>Bản phát hành Android mới nhất</span>
   <span class="text-[13px] text-dim"><strong class="block text-[22px] text-good">100%</strong>Miễn phí &amp; bản đồ OpenStreetMap</span>
 </div>
 
@@ -298,7 +299,7 @@
           <img src="assets/nep-logo.jpg" alt="Logo Nép" class="h-16 w-16 rounded-2xl border border-white/10 shadow-[0_0_24px_rgba(255,79,163,0.4)] object-cover" />
           <div>
             <div class="text-[26px] font-extrabold tracking-[-0.03em] text-ink">Nép</div>
-            <div class="text-sm font-medium text-faint">Musketeers-Party · Android APK v1.1.3</div>
+            <div class="text-sm font-medium text-faint">Musketeers-Party · Android APK <span data-version></span></div>
           </div>
         </div>
         <div class="relative z-10">
@@ -310,7 +311,7 @@
             <span class="inline-block whitespace-nowrap rounded-full border border-line bg-elev2 px-2.5 py-[3px] text-[11px] font-semibold text-dim">Android 13+</span>
           </div>
           <div class="mt-4 flex flex-wrap items-center gap-3">
-            <a class="btn-primary inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold no-underline" href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk"><i data-lucide="download" class="h-4 w-4"></i> Tải Nep-1.1.3.apk</a>
+            <a class="btn-primary inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold no-underline" data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest"><i data-lucide="download" class="h-4 w-4"></i> Tải <span data-apk-name>APK</span></a>
             <a class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-dim transition-colors hover:text-accenthover hover:no-underline" href="https://github.com/Musketeers-Party/Nep" target="_blank" rel="noopener">Mã nguồn GitHub <i data-lucide="external-link" class="h-4 w-4"></i></a>
           </div>
         </div>
@@ -334,7 +335,7 @@
       <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <span class="mb-2 inline-block rounded-full border border-accent/30 bg-elev2 px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] text-accenthover">Ảnh chụp thực tế</span>
-          <h3 class="text-2xl font-extrabold tracking-[-0.02em] text-ink">Giao diện trên Android (v1.1.3)</h3>
+          <h3 class="text-2xl font-extrabold tracking-[-0.02em] text-ink">Giao diện trên Android</h3>
         </div>
         <p class="text-sm text-dim">Ảnh chụp trực tiếp từ bản APK phát hành trên thiết bị thật.</p>
       </div>
@@ -376,8 +377,8 @@
             Ứng dụng hoạt động độc lập, không cần môi trường phát triển. Bạn có thể tải trực tiếp tệp cài đặt APK bản mới nhất từ GitHub Releases.
           </p>
           <div class="flex flex-wrap gap-3">
-            <a href="https://github.com/Musketeers-Party/Nep/releases/download/1.1.3/Nep-1.1.3.apk" class="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold no-underline">
-              <i data-lucide="download" class="h-4 w-4"></i> Tải Nep-1.1.3.apk
+            <a data-apk href="https://github.com/Musketeers-Party/Nep/releases/latest" class="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold no-underline">
+              <i data-lucide="download" class="h-4 w-4"></i> Tải <span data-apk-name>APK</span>
             </a>
             <a href="https://github.com/Musketeers-Party/Nep/releases" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-lineStrong bg-elev2 px-5 py-3 text-sm font-bold text-ink transition-all hover:border-violet hover:text-accenthover hover:no-underline">
               <i data-lucide="tag" class="h-4 w-4"></i> Tất cả bản phát hành
@@ -390,7 +391,7 @@
         <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div class="rounded-xl border border-line bg-bg p-4">
             <div class="mb-1 text-xs font-bold text-accenthover">Bước 1 · Tải tệp APK</div>
-            <p class="text-xs leading-relaxed text-dim">Nhấn nút <strong>Tải Nep-1.1.3.apk</strong> trên điện thoại Android (tương thích Android 13 / API 33 trở lên).</p>
+            <p class="text-xs leading-relaxed text-dim">Nhấn nút <strong>Tải <span data-apk-name>APK</span></strong> trên điện thoại Android (tương thích Android 13 / API 33 trở lên).</p>
           </div>
           <div class="rounded-xl border border-line bg-bg p-4">
             <div class="mb-1 text-xs font-bold text-accenthover">Bước 2 · Cấp quyền cài đặt</div>
